@@ -1,3 +1,3 @@
-   - [EPICS to Kafka (ESS)](https://github.com/ess-dmsc/forward-epics-to-kafka) - doesn't appear to use "Connector" or "Streams" APIs - single experiment controls vs entire machine control system scalability?  Requires EPICS 7?   
+   - [EPICS to Kafka (ESS)](https://github.com/ess-dmsc/forward-epics-to-kafka) - does not use Connector API.  Requires EPICS 7?   
    - [Control System Studio Phoebus Alarms over Kafka](https://github.com/ControlSystemStudio/phoebus/tree/master/app/alarm) - requires Control System Studio
    - [Kafka at CERN](http://icalepcs2019.vrws.de/papers/mompl010.pdf)
